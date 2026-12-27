@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 370" width="920" height="370">
+  <rect width="920" height="370" fill="#07080a"/>
+  <text x="50" y="52" fill="#f4f4f2" font-family="sans-serif" font-size="22" font-weight="bold">Flask REST API Tutorial</text>
+  <text x="50" y="78" fill="#9ea4ae" font-family="monospace" font-size="12">Flask-RESTful + Flask-SQLAlchemy SQLite User CRUD</text>
+  <line x1="290" y1="220" x2="340" y2="220" stroke="#ff5a36" stroke-width="2" stroke-dasharray="4 3"/>
+  <line x1="580" y1="220" x2="630" y2="220" stroke="#ff5a36" stroke-width="2" stroke-dasharray="4 3"/>
+  
+  <rect x="50" y="110" width="240" height="220" rx="6" fill="#0d1117" stroke="#ff5a36" stroke-width="1.4"/>
+  <rect x="50" y="110" width="240" height="32" rx="6" fill="#161b22"/>
+  <text x="64" y="131" fill="#ff8b67" font-family="monospace" font-size="12" font-weight="bold">CLIENT REQUESTS</text>
+  <text x="66" y="162" fill="#d0d4dc" font-family="monospace" font-size="12">• GET / POST /api/users</text><text x="66" y="188" fill="#d0d4dc" font-family="monospace" font-size="12">• GET / PATCH / DELETE</text><text x="66" y="214" fill="#d0d4dc" font-family="monospace" font-size="12">• reqparse JSON validation</text>
+  <rect x="340" y="110" width="240" height="220" rx="6" fill="#0d1117" stroke="#ff5a36" stroke-width="1.4"/>
+  <rect x="340" y="110" width="240" height="32" rx="6" fill="#161b22"/>
+  <text x="354" y="131" fill="#ff8b67" font-family="monospace" font-size="12" font-weight="bold">FLASK-RESTFUL (api.py)</text>
+  <text x="356" y="162" fill="#d0d4dc" font-family="monospace" font-size="12">• Users &amp; User Resources</text><text x="356" y="188" fill="#d0d4dc" font-family="monospace" font-size="12">• @marshal_with(userFields)</text><text x="356" y="214" fill="#d0d4dc" font-family="monospace" font-size="12">• SQLAlchemy UserModel</text>
+  <rect x="630" y="110" width="240" height="220" rx="6" fill="#0d1117" stroke="#ff5a36" stroke-width="1.4"/>
+  <rect x="630" y="110" width="240" height="32" rx="6" fill="#161b22"/>
+  <text x="644" y="131" fill="#ff8b67" font-family="monospace" font-size="12" font-weight="bold">SQLITE STORAGE</text>
+  <text x="646" y="162" fill="#d0d4dc" font-family="monospace" font-size="12">• create_db.py init</text><text x="646" y="188" fill="#d0d4dc" font-family="monospace" font-size="12">• instance/database.db</text><text x="646" y="214" fill="#d0d4dc" font-family="monospace" font-size="12">• Unique name &amp; email</text>
+</svg>

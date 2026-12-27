@@ -1,19 +1,34 @@
-# Flask REST API Tutorial
+# Flask REST API Tutorial (`flask-rest-api-tutorial`)
 
-A lightweight RESTful API built with Flask, Flask-RESTful, and SQLAlchemy for managing user records.
+A lightweight RESTful user-management API built with **Flask**, **Flask-RESTful**, and **Flask-SQLAlchemy** backed by SQLite (`database.db`).
 
-**Tech Stack:** Python, Flask, Flask-RESTful, Flask-SQLAlchemy, SQLite
+---
 
-## How to Run
+## Architecture
+
+![Architecture](docs/architecture.svg)
+
+---
+
+## Use Case & Endpoints
+
+- `UserModel` (`id`, `name`, `email`) persisted in SQLite via `create_db.py`.
+- `Users` and `User` `Resource` classes in `api.py` with `reqparse` input validation and `@marshal_with(userFields)` JSON serialization.
+
+---
+
+## Tech Stack
+
+- Python, Flask `3.1.2`, Flask-RESTful, Flask-SQLAlchemy, SQLite
+
+---
+
+## Setup & Usage
 
 ```bash
+git clone https://github.com/Royson-salis-18/flask-rest-api-tutorial.git
+cd flask-rest-api-tutorial
 pip install -r requirements.txt
-python create_db.py
-python api.py
+python3 create_db.py
+python3 api.py
 ```
-
-## Project Files
-
-- `api.py`
-- `create_db.py`
-- `requirements.txt`
