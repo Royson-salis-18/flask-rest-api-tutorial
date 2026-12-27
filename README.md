@@ -2,6 +2,13 @@
 
 A lightweight RESTful user-management API built with **Flask**, **Flask-RESTful**, and **Flask-SQLAlchemy** backed by SQLite (`database.db`).
 
+
+## Real-World Application & Why It Exists
+
+Small internal tools and prototype web apps often need a minimal, self-contained user CRUD service without heavyweight database infrastructure.
+
+- **Problem solved**: Demonstrates a clean, validated REST API backed by local SQLite storage ready to plug into any frontend.
+
 ---
 
 ## Architecture
